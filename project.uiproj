@@ -1,0 +1,6 @@
+{
+  "Name": "EnterUserData",
+  "ProjectType": "Process",
+  "Description": "Run a project analysis using Workflow Analyzer and fix errors and warnings.",
+  "MainFile": "Main.xaml"
+}
